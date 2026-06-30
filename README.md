@@ -19,16 +19,16 @@ An AI-powered Customer Support Automation System using **LangGraph** that:
 
 ```
 customer_support/
-├── state.py                    # Task 2: State schema (TypedDict)
+├── state.py                    #  State schema (TypedDict)
 ├── graph.py                    # Main graph assembly (all edges + nodes wired)
-├── demo.py                     # Task 10: Demonstration with 5 queries
+├── demo.py                     # Demonstration with 5 queries
 ├── memory.db                   # SQLite: customer interaction history
 ├── checkpoints.db              # SQLite: LangGraph state checkpoints
 ├── nodes/
-│   ├── intent_classifier.py    # Task 3: Intent classification node
-│   ├── agents.py               # Tasks 4+5: Router + 5 department agents
-│   ├── rag.py                  # Task 6: RAG pipeline (FAISS + OpenAI embeddings)
-│   └── memory_hitl_supervisor.py  # Tasks 7+8+9: Memory, HITL, Supervisor
+│   ├── intent_classifier.py    #  Intent classification node
+│   ├── agents.py               #  Router + 5 department agents
+│   ├── rag.py                  #  RAG pipeline (FAISS + OpenAI embeddings)
+│   └── memory_hitl_supervisor.py  #  Memory, HITL, Supervisor
 └── README.md
 ```
 
@@ -103,4 +103,4 @@ Conditional Router
 ---
 
 ## Author
-VIT-AP University | B.Tech CSE | IBM Agentic AI Professional Program
+Kadiyapu Durgesh Kumar | VIT-AP University | B.Tech CSE 
