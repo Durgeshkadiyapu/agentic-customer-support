@@ -1,5 +1,5 @@
 # ABC Technologies — AI Customer Support System
-## Built with LangGraph | Assignment Submission
+## Built with LangGraph
 
 ---
 
